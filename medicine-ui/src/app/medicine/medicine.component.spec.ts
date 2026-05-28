@@ -1,0 +1,22 @@
+import { ComponentFixture, TestBed } from '@angular/core/testing';
+
+import { MedicineComponent } from './medicine.component';
+
+describe('Medicine', () => {
+  let component: MedicineComponent ;
+  let fixture: ComponentFixture<MedicineComponent >;
+
+  beforeEach(async () => {
+    await TestBed.configureTestingModule({
+      imports: [MedicineComponent ],
+    }).compileComponents();
+
+    fixture = TestBed.createComponent(  MedicineComponent );
+    component = fixture.componentInstance;
+    await fixture.whenStable();
+  });
+
+  it('should create', () => {
+    expect(component).toBeTruthy();
+  });
+});

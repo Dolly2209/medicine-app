@@ -1,0 +1,38 @@
+<div>
+  <h2>Medicine List</h2>
+
+  <!-- Search -->
+  <input
+    [(ngModel)]="searchText"
+    (input)="loadData()"
+    placeholder="Search medicine"
+  />
+  
+ 
+@if (isLoading) {
+  <div>Loading...</div>
+}
+
+  @if (medicines.length > 0) {<!-- Table -->
+  <table border="1">
+    <tr>
+      <th>Name</th>
+      <th>Expiry</th>
+      <th>Quantity</th>
+      <th>Price</th>
+      <th>Brand</th>
+    </tr>
+    <tr *ngFor="let med of medicines" [ngClass]="getRowClass(med)">
+      <td>{{med.fullName}}</td>
+      <td>{{med.expiryDate | date}}</td>
+      <td>{{med.quantity}}</td>
+      <td>{{med.price | number:'1.2-2'}}</td>
+      <td>{{med.brand}}</td>
+    </tr>
+  </table>
+  }  
+@else {
+  <div>No data found</div>
+}
+
+</div>

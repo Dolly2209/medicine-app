@@ -1,0 +1,34 @@
+[
+  {
+    "FullName": "Paracetamol",
+    "Notes": "Pain relief",
+    "ExpiryDate": "2026-06-15",
+    "Quantity": 5,
+    "Price": 20.50,
+    "Brand": "ABC Pharma"
+  },
+  {
+    "FullName": "Ibuprofen",
+    "Notes": "Anti-inflammatory",
+    "ExpiryDate": "2026-07-30",
+    "Quantity": 25,
+    "Price": 45.75,
+    "Brand": "XYZ Pharma"
+  },
+  {
+    "FullName": "DEF Medicine",
+    "Notes": "Anti-inflammatory",
+    "ExpiryDate": "2026-07-10",
+    "Quantity": 9,
+    "Price": 45.75,
+    "Brand": "DEF Pharma"
+  },
+  {
+    "FullName": "DEF Medicine",
+    "Notes": "Anti-inflammatory",
+    "ExpiryDate": "2026-09-10",
+    "Quantity": 9,
+    "Price": 45.75,
+    "Brand": "DEF Pharma"
+  }
+]

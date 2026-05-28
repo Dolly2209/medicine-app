@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "xmdmEyForOQ=",
+  "success": true,
+  "projectFilePath": "C:\\medicine-app\\MedicineApi\\MedicineApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\doshah\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.8\\microsoft.aspnetcore.openapi.10.0.8.nupkg.sha512",
+    "C:\\Users\\doshah\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
